@@ -1,0 +1,4 @@
+# Cherry Mine Fire short
+Queue 4 #12 cartoon 3D short: Cherry Mine Fire (1909) — hay car caught fire under a kerosene torch, rescue cage made six trips, seventh came back too late, 259 men and boys lost (never shown, stated plainly once), mine sealed, 21 eight-day men survived behind an earth-and-timber barricade drinking seep water, emerged into daylight, stronger mine laws/rescue stations/Bureau of Mines, memorial. Respectful memorial focus.
+Composition CherryMineShort, 1998 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/cherry-mine-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/cherry-mine-short (no workflow files in repo push).

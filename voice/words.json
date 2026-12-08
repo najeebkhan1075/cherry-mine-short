@@ -1,0 +1,1177 @@
+[
+ {
+  "word": "Eight",
+  "start": 0.0,
+  "end": 0.209
+ },
+ {
+  "word": "days",
+  "start": 0.249,
+  "end": 0.423
+ },
+ {
+  "word": "after",
+  "start": 0.463,
+  "end": 0.671
+ },
+ {
+  "word": "the",
+  "start": 0.711,
+  "end": 0.85
+ },
+ {
+  "word": "fire,",
+  "start": 0.89,
+  "end": 1.099
+ },
+ {
+  "word": "twenty-one",
+  "start": 1.139,
+  "end": 1.522
+ },
+ {
+  "word": "miners",
+  "start": 1.562,
+  "end": 1.805
+ },
+ {
+  "word": "walked",
+  "start": 1.845,
+  "end": 2.089
+ },
+ {
+  "word": "out",
+  "start": 2.129,
+  "end": 2.268
+ },
+ {
+  "word": "of",
+  "start": 2.308,
+  "end": 2.412
+ },
+ {
+  "word": "a",
+  "start": 2.452,
+  "end": 2.522
+ },
+ {
+  "word": "mine",
+  "start": 2.562,
+  "end": 2.736
+ },
+ {
+  "word": "everyone",
+  "start": 2.776,
+  "end": 3.089
+ },
+ {
+  "word": "thought",
+  "start": 3.129,
+  "end": 3.407
+ },
+ {
+  "word": "was",
+  "start": 3.447,
+  "end": 3.586
+ },
+ {
+  "word": "a",
+  "start": 3.626,
+  "end": 3.696
+ },
+ {
+  "word": "tomb.",
+  "start": 3.736,
+  "end": 3.944
+ },
+ {
+  "word": "In",
+  "start": 3.944,
+  "end": 4.068
+ },
+ {
+  "word": "November",
+  "start": 4.108,
+  "end": 4.481
+ },
+ {
+  "word": "nineteen",
+  "start": 4.521,
+  "end": 4.894
+ },
+ {
+  "word": "oh",
+  "start": 4.934,
+  "end": 5.058
+ },
+ {
+  "word": "nine,",
+  "start": 5.098,
+  "end": 5.346
+ },
+ {
+  "word": "nearly",
+  "start": 5.386,
+  "end": 5.676
+ },
+ {
+  "word": "five",
+  "start": 5.716,
+  "end": 5.923
+ },
+ {
+  "word": "hundred",
+  "start": 5.963,
+  "end": 6.294
+ },
+ {
+  "word": "men",
+  "start": 6.334,
+  "end": 6.5
+ },
+ {
+  "word": "and",
+  "start": 6.54,
+  "end": 6.706
+ },
+ {
+  "word": "boys",
+  "start": 6.746,
+  "end": 6.953
+ },
+ {
+  "word": "worked",
+  "start": 6.993,
+  "end": 7.283
+ },
+ {
+  "word": "deep",
+  "start": 7.323,
+  "end": 7.53
+ },
+ {
+  "word": "under",
+  "start": 7.57,
+  "end": 7.818
+ },
+ {
+  "word": "Cherry,",
+  "start": 7.858,
+  "end": 8.189
+ },
+ {
+  "word": "Illinois.",
+  "start": 8.229,
+  "end": 8.643
+ },
+ {
+  "word": "Three",
+  "start": 8.643,
+  "end": 8.887
+ },
+ {
+  "word": "coal",
+  "start": 8.927,
+  "end": 9.13
+ },
+ {
+  "word": "seams",
+  "start": 9.17,
+  "end": 9.414
+ },
+ {
+  "word": "lay",
+  "start": 9.454,
+  "end": 9.616
+ },
+ {
+  "word": "below,",
+  "start": 9.656,
+  "end": 9.94
+ },
+ {
+  "word": "linked",
+  "start": 9.98,
+  "end": 10.264
+ },
+ {
+  "word": "by",
+  "start": 10.304,
+  "end": 10.426
+ },
+ {
+  "word": "two",
+  "start": 10.466,
+  "end": 10.629
+ },
+ {
+  "word": "shafts",
+  "start": 10.669,
+  "end": 10.953
+ },
+ {
+  "word": "and",
+  "start": 10.993,
+  "end": 11.155
+ },
+ {
+  "word": "a",
+  "start": 11.195,
+  "end": 11.276
+ },
+ {
+  "word": "steel",
+  "start": 11.316,
+  "end": 11.56
+ },
+ {
+  "word": "hoisting",
+  "start": 11.6,
+  "end": 11.966
+ },
+ {
+  "word": "cage.",
+  "start": 12.006,
+  "end": 12.249
+ },
+ {
+  "word": "The",
+  "start": 12.249,
+  "end": 12.403
+ },
+ {
+  "word": "electric",
+  "start": 12.443,
+  "end": 12.791
+ },
+ {
+  "word": "lights",
+  "start": 12.831,
+  "end": 13.1
+ },
+ {
+  "word": "had",
+  "start": 13.14,
+  "end": 13.295
+ },
+ {
+  "word": "failed,",
+  "start": 13.335,
+  "end": 13.643
+ },
+ {
+  "word": "so",
+  "start": 13.683,
+  "end": 13.799
+ },
+ {
+  "word": "open",
+  "start": 13.839,
+  "end": 14.032
+ },
+ {
+  "word": "kerosene",
+  "start": 14.072,
+  "end": 14.419
+ },
+ {
+  "word": "torches",
+  "start": 14.459,
+  "end": 14.767
+ },
+ {
+  "word": "lit",
+  "start": 14.807,
+  "end": 14.962
+ },
+ {
+  "word": "the",
+  "start": 15.002,
+  "end": 15.156
+ },
+ {
+  "word": "tunnels.",
+  "start": 15.196,
+  "end": 15.543
+ },
+ {
+  "word": "Just",
+  "start": 15.543,
+  "end": 15.735
+ },
+ {
+  "word": "after",
+  "start": 15.775,
+  "end": 16.006
+ },
+ {
+  "word": "noon,",
+  "start": 16.046,
+  "end": 16.276
+ },
+ {
+  "word": "a",
+  "start": 16.316,
+  "end": 16.393
+ },
+ {
+  "word": "car",
+  "start": 16.433,
+  "end": 16.587
+ },
+ {
+  "word": "of",
+  "start": 16.627,
+  "end": 16.742
+ },
+ {
+  "word": "hay",
+  "start": 16.782,
+  "end": 16.936
+ },
+ {
+  "word": "for",
+  "start": 16.976,
+  "end": 17.129
+ },
+ {
+  "word": "the",
+  "start": 17.169,
+  "end": 17.323
+ },
+ {
+  "word": "underground",
+  "start": 17.363,
+  "end": 17.824
+ },
+ {
+  "word": "mules",
+  "start": 17.864,
+  "end": 18.095
+ },
+ {
+  "word": "caught",
+  "start": 18.135,
+  "end": 18.404
+ },
+ {
+  "word": "fire",
+  "start": 18.444,
+  "end": 18.636
+ },
+ {
+  "word": "beneath",
+  "start": 18.676,
+  "end": 18.983
+ },
+ {
+  "word": "a",
+  "start": 19.023,
+  "end": 19.1
+ },
+ {
+  "word": "torch.",
+  "start": 19.14,
+  "end": 19.409
+ },
+ {
+  "word": "For",
+  "start": 19.409,
+  "end": 19.586
+ },
+ {
+  "word": "forty-five",
+  "start": 19.626,
+  "end": 20.113
+ },
+ {
+  "word": "minutes,",
+  "start": 20.153,
+  "end": 20.551
+ },
+ {
+  "word": "nobody",
+  "start": 20.591,
+  "end": 20.901
+ },
+ {
+  "word": "raised",
+  "start": 20.941,
+  "end": 21.251
+ },
+ {
+  "word": "the",
+  "start": 21.291,
+  "end": 21.468
+ },
+ {
+  "word": "alarm.",
+  "start": 21.508,
+  "end": 21.818
+ },
+ {
+  "word": "Then",
+  "start": 21.818,
+  "end": 22.126
+ },
+ {
+  "word": "the",
+  "start": 22.166,
+  "end": 22.413
+ },
+ {
+  "word": "timbers",
+  "start": 22.453,
+  "end": 22.947
+ },
+ {
+  "word": "began",
+  "start": 22.987,
+  "end": 23.357
+ },
+ {
+  "word": "to",
+  "start": 23.397,
+  "end": 23.582
+ },
+ {
+  "word": "burn.",
+  "start": 23.622,
+  "end": 23.993
+ },
+ {
+  "word": "Some",
+  "start": 23.993,
+  "end": 24.273
+ },
+ {
+  "word": "two",
+  "start": 24.313,
+  "end": 24.537
+ },
+ {
+  "word": "hundred",
+  "start": 24.577,
+  "end": 25.025
+ },
+ {
+  "word": "escaped.",
+  "start": 25.065,
+  "end": 25.569
+ },
+ {
+  "word": "Twelve",
+  "start": 25.569,
+  "end": 25.889
+ },
+ {
+  "word": "rescuers",
+  "start": 25.929,
+  "end": 26.34
+ },
+ {
+  "word": "rode",
+  "start": 26.38,
+  "end": 26.608
+ },
+ {
+  "word": "the",
+  "start": 26.648,
+  "end": 26.831
+ },
+ {
+  "word": "cage",
+  "start": 26.871,
+  "end": 27.099
+ },
+ {
+  "word": "down",
+  "start": 27.139,
+  "end": 27.367
+ },
+ {
+  "word": "again",
+  "start": 27.407,
+  "end": 27.681
+ },
+ {
+  "word": "and",
+  "start": 27.721,
+  "end": 27.904
+ },
+ {
+  "word": "again.",
+  "start": 27.944,
+  "end": 28.264
+ },
+ {
+  "word": "Six",
+  "start": 28.264,
+  "end": 28.502
+ },
+ {
+  "word": "trips",
+  "start": 28.542,
+  "end": 28.899
+ },
+ {
+  "word": "brought",
+  "start": 28.939,
+  "end": 29.414
+ },
+ {
+  "word": "men",
+  "start": 29.454,
+  "end": 29.692
+ },
+ {
+  "word": "up.",
+  "start": 29.732,
+  "end": 29.97
+ },
+ {
+  "word": "On",
+  "start": 29.97,
+  "end": 30.094
+ },
+ {
+  "word": "the",
+  "start": 30.134,
+  "end": 30.299
+ },
+ {
+  "word": "seventh,",
+  "start": 30.339,
+  "end": 30.71
+ },
+ {
+  "word": "the",
+  "start": 30.75,
+  "end": 30.914
+ },
+ {
+  "word": "cage",
+  "start": 30.954,
+  "end": 31.161
+ },
+ {
+  "word": "came",
+  "start": 31.201,
+  "end": 31.407
+ },
+ {
+  "word": "back",
+  "start": 31.447,
+  "end": 31.653
+ },
+ {
+  "word": "too",
+  "start": 31.693,
+  "end": 31.858
+ },
+ {
+  "word": "late.",
+  "start": 31.898,
+  "end": 32.145
+ },
+ {
+  "word": "Two",
+  "start": 32.145,
+  "end": 32.298
+ },
+ {
+  "word": "hundred",
+  "start": 32.338,
+  "end": 32.646
+ },
+ {
+  "word": "and",
+  "start": 32.686,
+  "end": 32.839
+ },
+ {
+  "word": "fifty-nine",
+  "start": 32.879,
+  "end": 33.302
+ },
+ {
+  "word": "men",
+  "start": 33.342,
+  "end": 33.496
+ },
+ {
+  "word": "and",
+  "start": 33.536,
+  "end": 33.689
+ },
+ {
+  "word": "boys",
+  "start": 33.729,
+  "end": 33.921
+ },
+ {
+  "word": "were",
+  "start": 33.961,
+  "end": 34.153
+ },
+ {
+  "word": "lost.",
+  "start": 34.193,
+  "end": 34.424
+ },
+ {
+  "word": "The",
+  "start": 34.424,
+  "end": 34.597
+ },
+ {
+  "word": "mine",
+  "start": 34.637,
+  "end": 34.855
+ },
+ {
+  "word": "was",
+  "start": 34.895,
+  "end": 35.069
+ },
+ {
+  "word": "sealed",
+  "start": 35.109,
+  "end": 35.413
+ },
+ {
+  "word": "to",
+  "start": 35.453,
+  "end": 35.583
+ },
+ {
+  "word": "smother",
+  "start": 35.623,
+  "end": 35.971
+ },
+ {
+  "word": "the",
+  "start": 36.011,
+  "end": 36.185
+ },
+ {
+  "word": "flames.",
+  "start": 36.225,
+  "end": 36.572
+ },
+ {
+  "word": "Luckily,",
+  "start": 36.572,
+  "end": 36.926
+ },
+ {
+  "word": "one",
+  "start": 36.966,
+  "end": 37.124
+ },
+ {
+  "word": "group",
+  "start": 37.164,
+  "end": 37.4
+ },
+ {
+  "word": "had",
+  "start": 37.44,
+  "end": 37.597
+ },
+ {
+  "word": "built",
+  "start": 37.637,
+  "end": 37.874
+ },
+ {
+  "word": "a",
+  "start": 37.914,
+  "end": 37.992
+ },
+ {
+  "word": "wall",
+  "start": 38.032,
+  "end": 38.229
+ },
+ {
+  "word": "of",
+  "start": 38.269,
+  "end": 38.387
+ },
+ {
+  "word": "earth",
+  "start": 38.427,
+  "end": 38.663
+ },
+ {
+  "word": "and",
+  "start": 38.703,
+  "end": 38.861
+ },
+ {
+  "word": "timber.",
+  "start": 38.901,
+  "end": 39.215
+ },
+ {
+  "word": "Unluckily,",
+  "start": 39.215,
+  "end": 39.737
+ },
+ {
+  "word": "it",
+  "start": 39.777,
+  "end": 39.919
+ },
+ {
+  "word": "trapped",
+  "start": 39.959,
+  "end": 40.339
+ },
+ {
+  "word": "them",
+  "start": 40.379,
+  "end": 40.616
+ },
+ {
+  "word": "in",
+  "start": 40.656,
+  "end": 40.798
+ },
+ {
+  "word": "darkness.",
+  "start": 40.838,
+  "end": 41.312
+ },
+ {
+  "word": "Like",
+  "start": 41.312,
+  "end": 41.535
+ },
+ {
+  "word": "sealing",
+  "start": 41.575,
+  "end": 41.932
+ },
+ {
+  "word": "a",
+  "start": 41.972,
+  "end": 42.061
+ },
+ {
+  "word": "jar,",
+  "start": 42.101,
+  "end": 42.324
+ },
+ {
+  "word": "the",
+  "start": 42.364,
+  "end": 42.543
+ },
+ {
+  "word": "barricade",
+  "start": 42.583,
+  "end": 43.029
+ },
+ {
+  "word": "kept",
+  "start": 43.069,
+  "end": 43.292
+ },
+ {
+  "word": "bad",
+  "start": 43.332,
+  "end": 43.511
+ },
+ {
+  "word": "air",
+  "start": 43.551,
+  "end": 43.729
+ },
+ {
+  "word": "out,",
+  "start": 43.769,
+  "end": 43.992
+ },
+ {
+  "word": "and",
+  "start": 44.032,
+  "end": 44.211
+ },
+ {
+  "word": "breathable",
+  "start": 44.251,
+  "end": 44.741
+ },
+ {
+  "word": "air",
+  "start": 44.781,
+  "end": 44.96
+ },
+ {
+  "word": "in.",
+  "start": 45.0,
+  "end": 45.178
+ },
+ {
+  "word": "With",
+  "start": 45.178,
+  "end": 45.373
+ },
+ {
+  "word": "no",
+  "start": 45.413,
+  "end": 45.529
+ },
+ {
+  "word": "food,",
+  "start": 45.569,
+  "end": 45.803
+ },
+ {
+  "word": "they",
+  "start": 45.843,
+  "end": 46.037
+ },
+ {
+  "word": "drank",
+  "start": 46.077,
+  "end": 46.311
+ },
+ {
+  "word": "water",
+  "start": 46.351,
+  "end": 46.584
+ },
+ {
+  "word": "seeping",
+  "start": 46.624,
+  "end": 46.935
+ },
+ {
+  "word": "from",
+  "start": 46.975,
+  "end": 47.17
+ },
+ {
+  "word": "the",
+  "start": 47.21,
+  "end": 47.365
+ },
+ {
+  "word": "coal,",
+  "start": 47.405,
+  "end": 47.639
+ },
+ {
+  "word": "and",
+  "start": 47.679,
+  "end": 47.834
+ },
+ {
+  "word": "waited.",
+  "start": 47.874,
+  "end": 48.186
+ },
+ {
+  "word": "Day",
+  "start": 48.186,
+  "end": 48.383
+ },
+ {
+  "word": "after",
+  "start": 48.423,
+  "end": 48.719
+ },
+ {
+  "word": "day,",
+  "start": 48.759,
+  "end": 49.006
+ },
+ {
+  "word": "rescuers",
+  "start": 49.046,
+  "end": 49.49
+ },
+ {
+  "word": "searched",
+  "start": 49.53,
+  "end": 49.975
+ },
+ {
+  "word": "above.",
+  "start": 50.015,
+  "end": 50.36
+ },
+ {
+  "word": "Below,",
+  "start": 50.36,
+  "end": 50.836
+ },
+ {
+  "word": "hope",
+  "start": 50.876,
+  "end": 51.217
+ },
+ {
+  "word": "grew",
+  "start": 51.257,
+  "end": 51.597
+ },
+ {
+  "word": "thinner.",
+  "start": 51.637,
+  "end": 52.249
+ },
+ {
+  "word": "On",
+  "start": 52.249,
+  "end": 52.357
+ },
+ {
+  "word": "the",
+  "start": 52.397,
+  "end": 52.542
+ },
+ {
+  "word": "eighth",
+  "start": 52.582,
+  "end": 52.835
+ },
+ {
+  "word": "day,",
+  "start": 52.875,
+  "end": 53.055
+ },
+ {
+  "word": "searching",
+  "start": 53.095,
+  "end": 53.456
+ },
+ {
+  "word": "for",
+  "start": 53.496,
+  "end": 53.641
+ },
+ {
+  "word": "water,",
+  "start": 53.681,
+  "end": 53.934
+ },
+ {
+  "word": "the",
+  "start": 53.974,
+  "end": 54.118
+ },
+ {
+  "word": "twenty-one",
+  "start": 54.158,
+  "end": 54.556
+ },
+ {
+  "word": "met",
+  "start": 54.596,
+  "end": 54.74
+ },
+ {
+  "word": "a",
+  "start": 54.78,
+  "end": 54.853
+ },
+ {
+  "word": "rescue",
+  "start": 54.893,
+  "end": 55.145
+ },
+ {
+  "word": "party.",
+  "start": 55.185,
+  "end": 55.438
+ },
+ {
+  "word": "They",
+  "start": 55.438,
+  "end": 55.661
+ },
+ {
+  "word": "climbed",
+  "start": 55.701,
+  "end": 56.058
+ },
+ {
+  "word": "into",
+  "start": 56.098,
+  "end": 56.321
+ },
+ {
+  "word": "daylight,",
+  "start": 56.361,
+  "end": 56.808
+ },
+ {
+  "word": "gaunt",
+  "start": 56.848,
+  "end": 57.115
+ },
+ {
+  "word": "but",
+  "start": 57.155,
+  "end": 57.334
+ },
+ {
+  "word": "alive:",
+  "start": 57.374,
+  "end": 57.686
+ },
+ {
+  "word": "the",
+  "start": 57.726,
+  "end": 57.905
+ },
+ {
+  "word": "eight-day",
+  "start": 57.945,
+  "end": 58.391
+ },
+ {
+  "word": "men.",
+  "start": 58.431,
+  "end": 58.654
+ },
+ {
+  "word": "Cherry",
+  "start": 58.654,
+  "end": 58.918
+ },
+ {
+  "word": "changed",
+  "start": 58.958,
+  "end": 59.259
+ },
+ {
+  "word": "America:",
+  "start": 59.299,
+  "end": 59.638
+ },
+ {
+  "word": "stronger",
+  "start": 59.678,
+  "end": 60.017
+ },
+ {
+  "word": "mine",
+  "start": 60.057,
+  "end": 60.245
+ },
+ {
+  "word": "laws,",
+  "start": 60.285,
+  "end": 60.511
+ },
+ {
+  "word": "rescue",
+  "start": 60.551,
+  "end": 60.815
+ },
+ {
+  "word": "stations,",
+  "start": 60.855,
+  "end": 61.231
+ },
+ {
+  "word": "and",
+  "start": 61.271,
+  "end": 61.422
+ },
+ {
+  "word": "a",
+  "start": 61.462,
+  "end": 61.537
+ },
+ {
+  "word": "Bureau",
+  "start": 61.577,
+  "end": 61.841
+ },
+ {
+  "word": "of",
+  "start": 61.881,
+  "end": 61.994
+ },
+ {
+  "word": "Mines",
+  "start": 62.034,
+  "end": 62.26
+ },
+ {
+  "word": "followed.",
+  "start": 62.3,
+  "end": 62.676
+ },
+ {
+  "word": "But",
+  "start": 62.676,
+  "end": 62.836
+ },
+ {
+  "word": "its",
+  "start": 62.876,
+  "end": 63.036
+ },
+ {
+  "word": "truest",
+  "start": 63.076,
+  "end": 63.356
+ },
+ {
+  "word": "memorial",
+  "start": 63.396,
+  "end": 63.756
+ },
+ {
+  "word": "is",
+  "start": 63.796,
+  "end": 63.916
+ },
+ {
+  "word": "simple:",
+  "start": 63.956,
+  "end": 64.276
+ },
+ {
+  "word": "two",
+  "start": 64.316,
+  "end": 64.476
+ },
+ {
+  "word": "hundred",
+  "start": 64.516,
+  "end": 64.835
+ },
+ {
+  "word": "and",
+  "start": 64.875,
+  "end": 65.035
+ },
+ {
+  "word": "fifty-nine",
+  "start": 65.075,
+  "end": 65.515
+ },
+ {
+  "word": "names,",
+  "start": 65.555,
+  "end": 65.835
+ },
+ {
+  "word": "never",
+  "start": 65.875,
+  "end": 66.115
+ },
+ {
+  "word": "forgotten.",
+  "start": 66.155,
+  "end": 66.595
+ }
+]

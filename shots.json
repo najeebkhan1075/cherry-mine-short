@@ -1,0 +1,86 @@
+{
+ "duration_s": 66.595,
+ "flash": [
+  118,
+  122
+ ],
+ "fps": 30,
+ "note": "1 hook cage rises golden, 2 setting Cherry tipple, 3 cutaway three seams two shafts, 4 tunnel torches hay car mule, 5 hay catches fire, 6 timbers burn alarm late, 7 escaped rescuers cage trips, 8 seventh too late 259 lost sealing quiet, 9 barricade luckily unluckily, 10 jar analogy home, 11 seep water waiting, 12 search above hope thinner, 13 eighth day meet rescue party, 14 daylight eight-day men golden, 15 memorial stones never forgotten golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 118
+  },
+  {
+   "id": 2,
+   "a": 118,
+   "b": 259
+  },
+  {
+   "id": 3,
+   "a": 259,
+   "b": 368
+  },
+  {
+   "id": 4,
+   "a": 368,
+   "b": 466
+  },
+  {
+   "id": 5,
+   "a": 466,
+   "b": 582
+  },
+  {
+   "id": 6,
+   "a": 582,
+   "b": 720
+  },
+  {
+   "id": 7,
+   "a": 720,
+   "b": 848
+  },
+  {
+   "id": 8,
+   "a": 848,
+   "b": 1097
+  },
+  {
+   "id": 9,
+   "a": 1097,
+   "b": 1239
+  },
+  {
+   "id": 10,
+   "a": 1239,
+   "b": 1355
+  },
+  {
+   "id": 11,
+   "a": 1355,
+   "b": 1446
+  },
+  {
+   "id": 12,
+   "a": 1446,
+   "b": 1568
+  },
+  {
+   "id": 13,
+   "a": 1568,
+   "b": 1663
+  },
+  {
+   "id": 14,
+   "a": 1663,
+   "b": 1760
+  },
+  {
+   "id": 15,
+   "a": 1760,
+   "b": 1998
+  }
+ ]
+}

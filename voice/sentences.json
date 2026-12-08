@@ -1,0 +1,168 @@
+{
+ "full_duration": 66.594583,
+ "sentence_sum_raw": 75.823166,
+ "scale": 0.8782880815079656,
+ "sentences": [
+  {
+   "sentence": "Eight days after the fire, twenty-one miners walked out of a mine everyone thought was a tomb.",
+   "start": 0.0,
+   "end": 3.944,
+   "duration": 3.944,
+   "words": 17
+  },
+  {
+   "sentence": "In November nineteen oh nine, nearly five hundred men and boys worked deep under Cherry, Illinois.",
+   "start": 3.944,
+   "end": 8.643,
+   "duration": 4.699,
+   "words": 16
+  },
+  {
+   "sentence": "Three coal seams lay below, linked by two shafts and a steel hoisting cage.",
+   "start": 8.643,
+   "end": 12.249,
+   "duration": 3.606,
+   "words": 14
+  },
+  {
+   "sentence": "The electric lights had failed, so open kerosene torches lit the tunnels.",
+   "start": 12.249,
+   "end": 15.543,
+   "duration": 3.294,
+   "words": 12
+  },
+  {
+   "sentence": "Just after noon, a car of hay for the underground mules caught fire beneath a torch.",
+   "start": 15.543,
+   "end": 19.409,
+   "duration": 3.866,
+   "words": 16
+  },
+  {
+   "sentence": "For forty-five minutes, nobody raised the alarm.",
+   "start": 19.409,
+   "end": 21.818,
+   "duration": 2.409,
+   "words": 7
+  },
+  {
+   "sentence": "Then the timbers began to burn.",
+   "start": 21.818,
+   "end": 23.993,
+   "duration": 2.175,
+   "words": 6
+  },
+  {
+   "sentence": "Some two hundred escaped.",
+   "start": 23.993,
+   "end": 25.569,
+   "duration": 1.576,
+   "words": 4
+  },
+  {
+   "sentence": "Twelve rescuers rode the cage down again and again.",
+   "start": 25.569,
+   "end": 28.264,
+   "duration": 2.695,
+   "words": 9
+  },
+  {
+   "sentence": "Six trips brought men up.",
+   "start": 28.264,
+   "end": 29.97,
+   "duration": 1.706,
+   "words": 5
+  },
+  {
+   "sentence": "On the seventh, the cage came back too late.",
+   "start": 29.97,
+   "end": 32.145,
+   "duration": 2.175,
+   "words": 9
+  },
+  {
+   "sentence": "Two hundred and fifty-nine men and boys were lost.",
+   "start": 32.145,
+   "end": 34.424,
+   "duration": 2.279,
+   "words": 9
+  },
+  {
+   "sentence": "The mine was sealed to smother the flames.",
+   "start": 34.424,
+   "end": 36.572,
+   "duration": 2.149,
+   "words": 8
+  },
+  {
+   "sentence": "Luckily, one group had built a wall of earth and timber.",
+   "start": 36.572,
+   "end": 39.215,
+   "duration": 2.643,
+   "words": 11
+  },
+  {
+   "sentence": "Unluckily, it trapped them in darkness.",
+   "start": 39.215,
+   "end": 41.312,
+   "duration": 2.097,
+   "words": 6
+  },
+  {
+   "sentence": "Like sealing a jar, the barricade kept bad air out, and breathable air in.",
+   "start": 41.312,
+   "end": 45.178,
+   "duration": 3.866,
+   "words": 14
+  },
+  {
+   "sentence": "With no food, they drank water seeping from the coal, and waited.",
+   "start": 45.178,
+   "end": 48.186,
+   "duration": 3.007,
+   "words": 12
+  },
+  {
+   "sentence": "Day after day, rescuers searched above.",
+   "start": 48.186,
+   "end": 50.36,
+   "duration": 2.175,
+   "words": 6
+  },
+  {
+   "sentence": "Below, hope grew thinner.",
+   "start": 50.36,
+   "end": 52.249,
+   "duration": 1.888,
+   "words": 4
+  },
+  {
+   "sentence": "On the eighth day, searching for water, the twenty-one met a rescue party.",
+   "start": 52.249,
+   "end": 55.438,
+   "duration": 3.19,
+   "words": 13
+  },
+  {
+   "sentence": "They climbed into daylight, gaunt but alive: the eight-day men.",
+   "start": 55.438,
+   "end": 58.654,
+   "duration": 3.216,
+   "words": 10
+  },
+  {
+   "sentence": "Cherry changed America: stronger mine laws, rescue stations, and a Bureau of Mines followed.",
+   "start": 58.654,
+   "end": 62.676,
+   "duration": 4.022,
+   "words": 14
+  },
+  {
+   "sentence": "But its truest memorial is simple: two hundred and fifty-nine names, never forgotten.",
+   "start": 62.676,
+   "end": 66.595,
+   "duration": 3.918,
+   "words": 13
+  }
+ ]
+}
